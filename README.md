@@ -1,2 +1,3 @@
 # TD-Git
-TD4 R3.14 - De Git a GitHub
+Projet du TD4 de R3.14 (version de Harry)
+Projet du TD4 de R3.14 (version de Harry)
