@@ -1,2 +1,2 @@
 # TD-Git
-Projet Git du TD4 (version du deuxieme PC)
+Projet du TD4 de R3.14 - De Git a GitHub
